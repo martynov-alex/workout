@@ -25,3 +25,4 @@ curl -LsSf https://astral.sh/uv/install.sh | env UV_NO_MODIFY_PATH=1 sh
 .venv/bin/python scripts/garmin/fetch_activities.py --week 2026-42
 .venv/bin/python scripts/garmin/fetch_health.py --week 2026-42
 ```
+
